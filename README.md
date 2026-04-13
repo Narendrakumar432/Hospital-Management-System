@@ -413,7 +413,7 @@ All errors return clean JSON responses:
 ## 👨‍💻 Developer
 
 **Narendra Kumar Panasakarla**
-- 🌐 LinkedIn: [linkedin.com/in/narendra-kumar](https://linkedin.com/in/narendra-kumar)
+- 🌐 LinkedIn: [linkedin.com/in/narendra-kumar]([https://linkedin.com/in/narendra-kumar](https://www.linkedin.com/in/panasakarla-narendra-kumar-java-developer/))
 - 📧 Email: narendrapanasakarla99@gmail.com
 - 🐙 GitHub: [github.com/narendra](https://github.com/narendra)
 
